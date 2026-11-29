@@ -4271,7 +4271,7 @@ Underweight on ETH-USD returned +0.3% raw but -3.6% alpha versus SPY over 5 sess
 
 <!-- ENTRY_END -->
 
-[2026-11-21 | BTC-USD | Underweight | pending]
+[2026-11-21 | BTC-USD | Underweight | -2.1% | -7.7% | 5d | resolved:2026-11-27]
 
 DECISION:
 **Rating**: Underweight
@@ -4314,9 +4314,12 @@ DECISION:
 
 **Time Horizon**: 2-6 weeks; review daily closes vs 57,747.77, 65,285 and 72,532, and after the December FOMC
 
+REFLECTION:
+The 5-day alpha of -7.7% (raw -2.1%) fits the Underweight call only loosely: BTC fell while SPY rose, but five days is too short to judge a 2-6 week thesis or the 55,000 target. The decline supports the trend and ETF-flow leg of the thesis, but the window does not show whether the 57,747.77 breakdown trigger fired or whether the squeeze risk the plan flagged materialized. Next time, write the checkpoint triggers (closes versus the 10 EMA, the 52-week low and the 200 SMA) into the thesis and grade the call on whether they fired, not on short-window relative return.
+
 <!-- ENTRY_END -->
 
-[2026-11-21 | ETH-USD | Underweight | pending]
+[2026-11-21 | ETH-USD | Underweight | -3.5% | -9.1% | 5d | resolved:2026-11-27]
 
 DECISION:
 **Rating**: Underweight
@@ -4343,6 +4346,9 @@ DECISION:
 **Price Target**: 1520.0
 
 **Time Horizon**: 2-6 weeks (check each daily close against 1,589 / 1,506 / 1,837; formal review at ~10 sessions)
+
+REFLECTION:
+The 5-day alpha of -9.1% (raw -3.5%) is consistent with the Underweight call, but five sessions is too short to judge a 2-6 week thesis, and the window did not test the 1,589 or 1,506 triggers. It supports the bearish direction, since price remained below the 10 EMA, VWMA and 200 SMA, while the ETF-outflow and death-cross components of the thesis are still unresolved. The next similar analysis should grade direction on which daily close (1,506 or 1,837) comes first rather than on 5-day alpha, which the 11-13 call showed can read positive during a correct multi-week decline, and should keep any trim sell orders within a few percent of spot so they actually fill.
 
 <!-- ENTRY_END -->
 
@@ -5578,6 +5584,112 @@ A flat-price window says nothing about direction. Score sizing separately from d
 **Price Target**: 1540.0
 
 **Time Horizon**: 2-6 weeks (5-session checkpoint: close below 1619.43/1600 vs. 3 closes above 1730 with RSI>40)
+
+<!-- ENTRY_END -->
+
+[2026-11-29 | BTC-USD | Underweight | pending]
+
+DECISION:
+**Rating**: Underweight
+
+**Executive Summary**: Underweight BTC-USD at 25–50% of your normal allocation. This is a trim, not an exit or a net short. If you hold more than 50%, sell about half of the excess now near 59,200. Sell the rest with limit orders laddered from 61,100 to 64,400. Any orders still unfilled after 5–7 sessions, or after a daily close below 58,799 on confirmed volume, get sold at market. On that 58,799 break, also cut to about 25%. On a break of the 55,150 52-week low, or any report that Strategy is selling BTC, cut to a token position. If earlier calls already took you to about 25%, hold there: don't buy back up, and don't sell more into an RSI in the 20s. If you're flat, don't open a long. Any short is optional and small, sized so a stop near 65,400 costs a fixed small fraction of the book. Horizon is 2–6 weeks.
+
+**Investment Thesis**: **The call.** The trader labelled this "Sell", but the ticket cuts to 40–50% of normal and keeps a core position. That is Underweight, which matches the Research Manager, so I'm rating what the trade does rather than its label. All three risk analysts agree the trend is down. They disagree only on how much to cut and whether to press a short. The Conservative and Neutral analysts made the stronger case there.
+
+**Why reduce:**
+- **Price is below every major average.** BTC-USD closed at 59,213.18, under the 10 EMA (61,118), the middle Bollinger band (64,377), the 200 SMA (71,705) and the 50 SMA (73,776).
+- **Highs and lows keep stepping down:** 80.4K, then about 64K on the bounce, then a 55.15K intraday low. The 50/200 SMA gap is about 2.9% and closing, so a death cross is approaching.
+- **Momentum hasn't turned.** The MACD line (-4,334) is still below its signal line (-4,429). The +95 histogram rests mostly on the provisional 11-29 bar, which traded only 12.94B of volume. There is no bullish divergence.
+- **Flows are negative.** About $5.8B left spot ETFs in November. Whales reportedly sold about 20K BTC. Hashprice hit a record low on 11-27, which puts miners under stress. Strategy is spending on buying back its STRC preferred stock instead of buying BTC, so a major buyer is gone for now.
+- **Macro gives no support.** Global M2 is down 0.8%, the dollar is up 1.8%, and markets price 99% odds of no Fed cuts in 2026.
+- **Our record supports the direction.** The Underweight calls from 11-16 to 11-21 mostly saw BTC lag over five days, and price has fallen from about 65K to about 59K.
+
+**Why not Sell, and why I reject the Aggressive plan to sell most of it and press a short:**
+- **The stop is too tight.** Both other analysts showed the 64,400 stop is only about 1.2 ATR from a 61,100 entry (ATR is about 2,794), so normal daily noise would trigger it. The 1.8:1 and 3.4:1 reward-to-risk figures only work because of that stop. With a 1.5–2 ATR stop, the setup is close to 1:1.
+- **The bounce risk is real.** Price already bounced about 16% off 55,150 from an RSI near 17. RSI is now 25.8. Our 11-19 lesson was that we under-weighted exactly this kind of oversold rebound.
+- **Polymarket adds no edge.** The Neutral analyst showed that a 58% chance of touching 55K roughly matches what a plain volatility model gives for a level 7–8% away. It measures touches, not closes.
+- **The van de Poppe view cuts both ways.** He calls the December dip a buying opportunity before a push toward 100K in Q1 2027.
+- **Strategy isn't selling.** It holds about $5B in cash, and no forced BTC sales have been reported.
+
+**Corrections to the trader's ticket:**
+- The 64,400 "stop" is inverted for a trim. For a long being reduced, 64,400 is a level where you stop selling and reassess. It only works as a stop for a new short, and that short's stop belongs near 65,300–65,500 (about 1.5 ATR), with the position sized down to fit.
+- The Neutral analyst is right to ladder the second tranche rather than sell it as one block across a 3,000-point range.
+- Earlier ETH and BTC reviews showed that sell limits resting far above price often don't fill in a grinding decline. Hence the 5–7 session deadline and the market-sell fallback.
+- Don't act on the 11-29 bar until its close and volume are confirmed. Check the live quote first.
+
+**Expected path, stated in advance and scored on which triggers fire:**
+- **5-day base case:** a range of roughly ±1 ATR, about 56.4K–62K, with a failed bounce below 61.1K–64.4K.
+- **Confirmed:** a daily close below 58,799 on confirmed volume. Cut to about 25%.
+- **Strongly confirmed:** a break of 55,150, or reported BTC selling by Strategy. Cut to a token position.
+- **Timing miss:** a daily close above 61.1K that holds. Stop trimming.
+- **Thesis wrong (move to Hold):** a reclaim of 64.4K on volume, plus a MACD cross above signal with the histogram positive for several sessions.
+- **Overweight:** only with at least two of these: a 64.4K reclaim, a sustained MACD cross, several weeks of net ETF inflows, and a flattening 50 SMA. Rebuild about a third at a time.
+
+**Data gaps:** no funding, open-interest or liquidation data, no Strategy debt schedule, no daily ETF flow series, no Reddit sentiment, and the 11-29 close is unconfirmed. These gaps are why this is a trim and not an exit. The 55,150 target is a downside reference, not a short target.
+
+**Price Target**: 55150.0
+
+**Time Horizon**: 2-6 weeks; review daily closes against 58,799 / 55,150 below and 61,100 / 64,400 above, with a 5-day check scored on triggers
+
+<!-- ENTRY_END -->
+
+[2026-11-29 | ETH-USD | Underweight | pending]
+
+DECISION:
+**Rating**: Underweight
+
+**Executive Summary**: Hold ETH-USD at no more than 25% of a standard allocation. This is a cut to a long position, not a short. If earlier plans already took you below 25%, stay there and buy nothing back; the plan's 50% figure is not a level to rebuild to. If you hold more than 25%, sell half of the excess now near 1,644. Put limit sells for the rest at 1,700–1,720, where the 10 EMA and VWMA sit. If they don't fill within 5 sessions, sell at the market close. Act on daily closes only: below 1,589, cut to 10–15%; below 1,538.60, cut to 10% or less; below 1,506, hold a token position or nothing. A daily close above 1,769 is where you stop selling and reassess. It is not a stop-loss. The horizon is 2–6 weeks.
+
+**Investment Thesis**: **The trend is down, and all three analysts agree.**
+- ETH-USD at 1,643.91 is below the 10 EMA (1,708), the VWMA (1,719), the 200 SMA (2,103) and the 50 SMA (2,134). Price is down about 41% from the 2,776 peak.
+- The 50 SMA is only about 31 points above the 200 SMA and falling faster, so a death cross is close.
+- Since 11-21, daily closes have stayed between 1,662 and 1,722, and every bounce has stalled under a falling VWMA. That is a pattern of lower highs (Neutral analyst).
+- The money is still leaving. Spot ETF outflows exceed $5.3B. USDT supply fell $8.1B in 60 days, the steepest drop since 2022, and nearly all of it was on Ethereum. Whales sold more than $120M of ETH. Markets price no Fed cuts in 2026.
+- The Neutral analyst is right that these flow signals are more reliable than the thin StockTwits and prediction-market data.
+- The current MACD histogram reading (+6.18) is smaller than the 11-04 reading (+8.11), and that one failed the next day. The last oversold bounce, from RSI 19.8 on 11-14, peaked at 1,835 and then fell to 1,619.
+
+**Why the ceiling is 25%, not the plan's 50%.**
+- Our 11-21 memo set 25% as the maximum position. It said to cut further on daily closes below 1,589 and 1,506, and to reassess only above 1,837.
+- None of those levels has closed since. On 11-21 the price only wicked to 1,538.60 intraday.
+- Earlier reviews taught us to treat our own triggers as binding. Moving back to 50% would mean buying into a confirmed downtrend that our rules told us to leave.
+- The direction has held up so far: price went from 2,009 at the 11-13 call to the 1,620–1,720 range now. The 11-21 call returned -3.5% raw and -9.1% against SPY over 5 days.
+
+**Why not Sell, and why no short.**
+- The case against selling everything now is real. RSI is 27, recovering from 19.5. The 11-25 low (1,607.60) was higher than the 11-21 low (1,538.60). The MACD histogram has turned positive. About $80M of shorts were just forced to close.
+- The Conservative analyst adds that holiday trading is thin and traders were buying downside protection into the November 27 options expiry, which is the kind of positioning that can fuel a squeeze.
+- Our BTC lesson from 11-19 says oversold momentum with a higher low deserves more weight against a breakdown call.
+- The Aggressive analyst's larger short doesn't hold up on the numbers. The 42-point stop at 1,750 is less than half the 98-point ATR, so normal daily swings would hit it. Widening the stop to 1.5–2 ATR (about 1,855–1,905) risks 147–196 points to make 89–170 points down to 1,619/1,538. That is roughly 0.5–1.2 to 1, which is not lopsided.
+- The Neutral analyst also caught an inconsistency: the Aggressive case uses the tight stop to make the reward look good while calling the same stop too tight to work.
+- Shorting is a separate decision from cutting a long whose size we don't know. Anyone who wants a short should wait for a daily close below 1,538.60, keep it small and pre-sized, and set the stop above 1,600.
+
+**Fixes to the trader's order.**
+- The 1,750 "stop" sits above a 1,708 sell price. That only makes sense for a short. For cutting a long, the 1,769 daily close (the Neutral analyst's invalidation level) is where to reassess, and the protection comes from the cut triggers below the price.
+- Earlier memos found that sell orders resting above the price often don't fill in a slow decline, and 1,708 is about 4% above the price. So half the excess is sold now, and the rest has a 5-session deadline to sell at market.
+- Following the Neutral and Conservative analysts, all triggers use daily closes, not intraday wicks.
+
+**Expected path and how to grade it.**
+- Over 5–10 sessions, I expect either a bounce into 1,700–1,769 that fails, or a test of 1,589 and then 1,538.
+- The call is graded on which daily close comes first: below 1,538.60 or 1,506 (supports the call), or above 1,769 on rising volume (counts against it).
+- A 5-day return against SPY only checks direction.
+- The case against this call: if a positive MACD histogram, RSI moving back above 30 and the 1,607.60 higher low together produce a close above 1,769, then the bearish read was wrong for the short term.
+
+**What would change the call.**
+- **Toward Hold, rebuilding to about 35%:** two daily closes above 1,769 on rising volume with the MACD histogram staying positive.
+- **To about 50%:** a close above 1,837 plus several sessions of ETF inflows.
+- **To standard weight:** reclaiming 2,103–2,134 (the 200 and 50 SMAs) with USDT supply on Ethereum growing again.
+- **Toward Sell:** a close below 1,506, a confirmed death cross with price below both averages, faster stablecoin outflows, a failed Glamsterdam test, or forced selling at crypto treasury companies.
+
+**Data gaps.**
+- There is no volume figure for 11-25 and no live price quote.
+- There is no current ETF flow figure and no Reddit data.
+- We don't have funding or open-interest data.
+- The 52-week low is 1,506.51 in one source, while the price file's lowest point is 1,538.60, so the history may be incomplete.
+
+These gaps are why I'm cutting deeply rather than exiting fully or shorting.
+
+**Price Target**: 1540.0
+
+**Time Horizon**: 2-6 weeks (check each daily close against 1,589 / 1,538.60 / 1,506 below and 1,769 above; formal review at ~10 sessions)
 
 <!-- ENTRY_END -->
 
