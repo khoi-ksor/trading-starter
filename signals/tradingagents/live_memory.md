@@ -5693,3 +5693,225 @@ These gaps are why I'm cutting deeply rather than exiting fully or shorting.
 
 <!-- ENTRY_END -->
 
+[2026-11-30 | AAPL | Hold | pending]
+
+DECISION:
+**Rating**: Hold
+
+**Executive Summary**: Keep AAPL at standard weight. Don't buy at the record close of about $358.54, and don't sell just because it's strong. If you're above your target weight, trim only the excess. New or underweight money builds in stages: about one-quarter of a standard position if a daily close holds the $351.5–352.4 zone (10-day EMA/VWMA), with a stop at about $336 (2× ATR). A second, smaller tranche of about one-eighth to one-quarter goes in near $343 (50-day SMA) only if price steadies there and the 10-K checks come back clean, with its own stop at about $327. If price closes above $362.32 on above-average volume while the MACD histogram is rising, wait for a retest of that level that holds, then add up to standard weight and treat the call as Overweight. The horizon is 4–8 weeks, and the call should be judged on which triggers fire, not on the 5-day return.
+
+**Investment Thesis**: **Why Hold.** After weighing the debate, the evidence is still balanced. All three analysts agreed that existing holders should keep standard weight and that nobody should add at $358. That agreement is the strongest signal in the debate. The arguments that remain are about how to execute, not which way the stock is going.
+
+**What rules out Underweight or Sell (the Aggressive analyst's valid points):**
+- **Trend:** price is above a rising 10-day EMA ($352.40), 50-day SMA ($343.27) and 200-day SMA ($304.38).
+- **Momentum:** RSI around 60 is healthy, not stretched.
+- **Fundamentals:**
+  - Revenue has grown about 16% year over year for three straight quarters.
+  - Gross margin rose from 48.2% to 50.1%.
+  - EPS grew 29%.
+  - Trailing free cash flow is about $106B, while peers burn cash on AI spending.
+- **Track record:** my AAPL Underweight calls on 10/27, 10/30, 11/03, 11/04 and 11/05 each lagged because they fought this trend. The Holds since 11/11 have all beaten SPY over 5 days (+1.3% to +4.7% alpha).
+
+**What rules out Overweight or Buy (the Conservative analyst's valid points):**
+- **Valuation:** 33.9x forward earnings, 39.6x trailing and roughly a 2% free cash flow yield. The good outcome is already priced in.
+- **No verified rates data:** FRED returned nothing, so the yield level is unknown. The 99% "no Fed cuts" reading comes from a thin prediction market.
+- **Fading momentum:** the MACD histogram fell from 0.92 to 0.22, there is a mild RSI divergence, and %B is about 0.86.
+- **Unconfirmed breakout:** the record close came on 22.68M shares in a holiday session. The Neutral analyst framed this correctly. A thin session can't confirm a breakout, and it can't be used to dismiss one either, so the breakout is simply unconfirmed.
+- **Unreconciled data:** stockholders' equity roughly doubled, and the cash flow figures don't reconcile.
+- **Insider selling:** about $160M sold with no purchases. That includes the COO's notices for about $39M at the record high.
+- **New legal risk:** the OpenAI countersuit filed on 11/27 hasn't been priced in yet.
+
+**Why the Aggressive plan to buy at market loses.** Buying at $358.54 with a stop at $343 risks about 15 points to reach first resistance at $362–365, only 4–6 points away. Both the Conservative and Neutral analysts showed this. Calling the 50-day SMA a "structural floor" overstates it. It sits about 4.3% below the close, which is two ordinary bad sessions at an ATR of 8.23.
+
+**What I take from the Neutral analyst.**
+- **Stop fix:** the stop for the $343 tranche must be measured from its own entry, about 2× ATR lower at roughly $327, not the $336 used for the $352 tranche. This follows the earlier lesson to check stop distance in ATR units before entering.
+- **No chasing:** a breakout above $362.32 should be bought on a retest that holds, not at market.
+- **Smaller starter option:** if you want exposure before any pullback, a starter of about one-eighth of a standard position is acceptable once Monday's price and the missing 11/30 data row are confirmed. Exit it on a close below the 10-day EMA.
+
+**Checkpoints for grading this call (4–8 weeks):**
+- **Hold confirmed:** price stays between $343 and $362.
+- **Upgrade to Overweight:** price closes above $362.32 on above-average volume with the MACD histogram rising, and the retest holds.
+- **Review risk:** a close below $343. If price doesn't recover within a few sessions, cut toward three-quarters of standard weight.
+
+**Downgrade to Underweight if any of these happen:**
+- a confirmed close below $343 together with failed data checks, such as free cash flow materially overstated;
+- OpenAI litigation that points to real damages or a supply injunction;
+- a sequential slowdown in revenue or gross margin next quarter.
+
+**Data still missing:**
+- **Filings:** the 10-K/10-Q check of operating cash flow minus capex against trailing free cash flow, the jump in equity, and the services breakdown behind the margin gain.
+- **Insider plans:** whether the insider sales were under 10b5-1 plans.
+- **Prices and rates:** the 11/30 price row and current 10-year yield and CPI levels.
+- **Your holdings:** apply all the fractions above to your own standard weight, and check a live quote before placing orders.
+
+**Price Target**: not provided
+
+**Time Horizon**: 4-8 weeks; judge against the $343 / $362.32 triggers, not 5-day alpha
+
+<!-- ENTRY_END -->
+
+[2026-11-30 | NVDA | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: Overweight NVDA, built slowly. The first step is about one-sixth of a standard allocation near $145–152. Add a second sixth only after Thursday's open congressional hearing, and only if price is still above the 11-25 intraday low of ~$141. Size everything bought before the hearings and the jobs report so that a gap to $110–115 costs no more than about 1% of the portfolio. That works out to about 3–4% of the portfolio at most, and 2% or less is sensible given our record. Do not use the Aggressive analyst's 6%. Exit fully on a daily close below $125.53. Add the next third on a close above the 10 EMA (~$155.4) that holds for two sessions with RSI rising. Go to standard weight, up to 1.25x, only after guidance supports the forward EPS or after a sustained close above ~$165. Review at ~$202 over 3–6 months.
+
+**Investment Thesis**: **Direction: the long case wins on value.** None of the analysts disputed the business. TTM revenue is ~$361.8B, the latest quarter is ~$96B and up ~18% from the prior quarter, gross margin is ~75%, operating margin ~66%, FCF ~$99B, debt-to-equity 0.14x and the current ratio ~4.1x. The Neutral analyst gave the most useful frame: even if you ignore the unverified $16.61 forward EPS, which implies a ~77% step-up, the stock is about 16x trailing earnings. The Research Manager showed that cutting the step-up to ~30% still leaves it near 12x forward. So value doesn't depend on the forward estimate being right. That rules out Underweight and Sell. Momentum is also no longer getting worse:
+- The MACD histogram narrowed from -4.63 to -0.09.
+- RSI came back from 15.
+- There has been no new closing low since 11-20 ($125.53).
+
+**Size and timing: the Conservative and Neutral analysts win.** The case is not a Buy, because momentum hasn't actually turned:
+- Price is below the 10 EMA, the 50 SMA and the 200 SMA (~$202), and a fresh 50/200 death cross has formed.
+- The MACD line is still ~16 points below zero.
+- RSI hasn't closed above 50 since the low.
+- The heavy-volume 11-23 bounce faded within two to three sessions, which looks like holders selling into strength.
+
+Beta is 2.25 and ATR is ~8.6%. Tuesday's closed-door testimony, Thursday's open session and Friday's jobs report can each gap the stock through a stop. There is no insider buying, and the feed shows heavy earlier selling (Stevens, ~$0.9B at $220–230).
+
+On the reward math, the Neutral analyst corrected both sides:
+- The nearest real upside, the 10 EMA (~3% up) and $165 (~10% up), is less than 1:1 against a 17% stop. The 2:1 setup only works if the stock gets all the way back to the 200 SMA, so this is a bet that the stock regains its averages, not a value fill.
+- The Conservative analyst's gap math was overstated: a gap to $110 on a 6% position costs ~1.6% of the book, not 2.3%. That is still over the 1% cap, so the Aggressive analyst's 6% starter is rejected.
+
+**Prior lessons drive the sizing.** Our run of five or more NVDA Overweight starters in late October and early November lost 6–18% in alpha because we bought into a falling trend and relied on stops that gaps went straight through. The lessons from those calls apply here:
+- Size for the gap, not the stop.
+- Verify prices before setting levels.
+- Avoid big pre-event exposure.
+
+But the 11-13 Hold missed a +8.1% alpha rebound. Its lesson was to commit to a small tranche in advance rather than sit at zero. A half-starter now, with the rest tied to the hearing outcome and to regaining the 10 EMA, follows both lessons. Existing holders already near standard weight should not add before Friday. Anyone above ~1x standard should trim back to standard before the events.
+
+**Checks to run before any order:**
+- Confirm the live quote against the 11-27 close of $150.49.
+- Verify the 11-23 +31.5% bar, since the entry, stop, $155.4 and $165 levels all come from this price series.
+- Check the 11-30 missing bar.
+- Reconcile the forward EPS with the quarterly figures. The latest quarter still reads ~$96B, so it is unclear whether a newer print is in the feed.
+
+If forward EPS comes in materially below ~$13, stay at starter size.
+
+**What would change the call:**
+- **Cut to Underweight:** guidance showing flat sequential revenue or a clear drop in gross margin; DOJ charges or more board departures from the congressional process; insider selling at these prices beyond scheduled plans.
+- **Exit fully:** a daily close below $125.53, especially on heavy volume.
+- **Move toward Buy:** a hold above the 10 EMA, RSI back above 50, a MACD bullish cross, and guidance confirming the EPS step-up, followed by a close above $165.
+- **Trim:** take the position back to standard weight on strength in the $190–205 range unless forward estimates have risen.
+
+**Still missing:** a verified live price and the 11-23 bar, a reconciled forward EPS, the options-implied move around the hearings, and customer-financing and China revenue details. The retail sentiment sample (14 labelled posts) got almost no weight.
+
+**Price Target**: 202.0
+
+**Time Horizon**: 3-6 months (half-starter now; further adds depend on Thursday's hearing, regaining the 10 EMA, and guidance)
+
+<!-- ENTRY_END -->
+
+[2026-11-30 | BTC-USD | Underweight | pending]
+
+DECISION:
+**Rating**: Underweight
+
+**Executive Summary**: Underweight BTC-USD at no more than 50% of a standard allocation. This trims a long; it is not a full exit or a new short. If you hold more than 50%, sell about half of the excess now near 60,400–61,000 and the rest through limit orders at 61,000–62,200, with a 5-session deadline and a market sale of anything still unfilled. If earlier plans already took you to 25–50%, sell nothing now. On a daily close below 58,799 that fails to reclaim 59,300 the next session, cut to about 35%. On a daily close below 55,150, cut to 25% or go flat. Don't average down. Rebuild to about 75% only after closes above the 10 EMA and 63,643 plus at least 3 straight days of ETF inflows. Horizon: 2–6 weeks.
+
+**Investment Thesis**: **Call: Underweight.** The trader labelled this 'Sell', but the ticket cuts to about 50% and keeps a core position. On our scale that is Underweight, which matches the Research Manager. All three risk analysts agree the trend is down. They disagree only on how hard to press. The Conservative and Neutral analysts won on mechanics and sizing. The Aggressive analyst was right on direction and wrong on adding short exposure.
+
+**Why reduce:**
+- **Trend:** BTC-USD closed at 60,443, below the falling 10 EMA (61,011), the 200 SMA (71,611) and the 50 SMA (73,328). It sits about 15% under the 200 SMA.
+- **Momentum:** the MACD line is near -4,100. The positive histogram is a cross below zero, which is typical of bear-market rallies.
+- **Flows:** November had record spot ETF outflows of about $5.5–5.8B, including eight straight outflow days. Whales sold about 20K BTC. Strategy has stopped buying and is under financing pressure.
+- **Prediction markets:** Polymarket puts 55% on a touch of $55K and 30% on $50K. These are touch probabilities, not path forecasts, as the Conservative analyst noted.
+- **Track record:** our Underweight calls from 11-16 to 11-21 were mostly right on direction, with price falling from about 65K to about 60K.
+
+**Why not Sell or a short:**
+- **Possible capitulation already happened:** the heaviest volume (60.7B and 58.4B on 11-20/21) came with the 55,150 low and an RSI of 17.5. RSI has since recovered to about 31, and the range has held for about 10 days. The 11-19 lesson says oversold rebounds should be treated as live scenarios, not tail risk.
+- **Less leverage:** derivatives exposure is reportedly down about 55% from peak. That figure comes from a single post, but if true it weakens the liquidation-cascade case that a short needs.
+- **The short math doesn't work.** The Conservative analyst showed that the 63,600 stop is less than one ATR (2,702) from a 61,000 entry and sits on the Bollinger middle band (63,643). Ordinary mean reversion would trigger it. The Neutral analyst added that a fill at 63,000 would leave the stop about 1% away, so the top of the sell zone and the stop sit in the same noise band.
+- **The add-on rule breaks the risk cap.** Adding below 58,799 against the original stop does not fit the 0.5–0.75% portfolio loss cap unless the whole position is resized.
+- **Unreliable data:** the 11-30 candle shows a close above its high, and the 11-29 row is missing. There is no FRED data and no confirmed spot price. The volume figure for the bounce may be an artifact of bad data.
+
+**Fixes to the ticket:**
+- **The 63,600 'stop' is inverted for a trim.** It is a stop-selling or reassess level, not a stop on the long. Close-based downside triggers replace it.
+- **Optional short, only for books that can short.** Open it only after a rejection in 61,000–62,200. Exit on a daily close above about 65,000 (about 1.5 ATR, clear of the middle band). Size it so a stop-out costs no more than 0.5% of the portfolio. Never pyramid on a break.
+- **Sell some now.** Earlier lessons showed that resting sell orders far above spot failed to fill. That is why part of the trim happens now and the limit orders stay within a few percent of spot, with a deadline.
+
+**Continuity with earlier plans:** the 11-21 plan's full-exit trigger was a daily close below 57,747.77. The lowest daily close since then is 58,799, so that trigger has not fired. Holders already at 25–50% stay where they are and do not buy back.
+
+**5-day checkpoint (score the triggers, not alpha alone):**
+- **On track:** no daily close above 63,643.
+- **Confirmed:** a close below 58,799 that fails to reclaim 59,300 the next session. Cut to about 35%.
+- **Sell trigger:** a close below 55,150. Cut to 25% or go flat.
+- **Timing miss:** two closes above the 10 EMA, then a close above 63,643, with 3 or more days of ETF inflows. Rebuild to about 75%.
+- **Thesis wrong:** a sustained close above the 200 SMA (71,611) or the 50 SMA (73,328), ideally with Strategy buying again. Return to full weight.
+
+**Data gaps:**
+- The 11-29 bar is missing and the 11-30 candle is inconsistent.
+- No live spot price, FRED, funding or open-interest data.
+- The leverage figure comes from a single post, and the sentiment sample is thin.
+
+These gaps are why this is a trim and not an exit. Check levels against a second source before you trade.
+
+**Price Target**: 55150.0
+
+**Time Horizon**: 2-6 weeks; review daily closes vs 58,799 / 55,150 (down) and 63,643 / 71,611 (up)
+
+<!-- ENTRY_END -->
+
+[2026-11-30 | ETH-USD | Underweight | pending]
+
+DECISION:
+**Rating**: Underweight
+
+**Executive Summary**: This trims a long. It is not a short. Hold no more than 25% of a standard ETH-USD allocation, and treat that as a ceiling, not a level to buy back up to. If earlier triggers already cut you to 10–25%, stay there. If you hold more than 25%, sell about half of the excess now near 1,672 and put limit sells for the rest at 1,700–1,720. If those haven't filled after 3 sessions, sell the rest at market. All cuts use daily closes:
+- Below 1,619 on rising volume: go to 10–15%.
+- Below 1,580: go to about 10%.
+- Below 1,506: go to a token position or zero.
+
+A daily close above 1,780 is where you stop selling and reassess. It is not a stop-loss. If you hold no ETH, do nothing: don't short and don't buy. Horizon is 2–6 weeks.
+
+**Investment Thesis**: **Direction: the bear case wins, and every analyst agrees on the structure.**
+- ETH-USD closed at 1,672.44, below the 10 EMA (1,702), the 200 SMA (2,100) and the 50 SMA (2,117). The 50 SMA has fallen about 400 points in a month and a death cross is close.
+- The MACD line is still below zero.
+- The four sessions of histogram improvement are the same pattern that failed on 11/04–11/07, and the Nov 26 bounce also failed.
+- Factors outside the chart point the same way, though each has caveats:
+  - About $5.3B of ETF outflows, scope unclear.
+  - An $8.1B USDT contraction concentrated on Ethereum. This is secondhand news, medium confidence.
+  - 99% odds of no Fed cuts.
+  - A 56% Polymarket chance of touching $1,500.
+- The bull catalysts are mostly not about ETH: the Swiss ETF holds BTC, and the Franklin Templeton news is a Hyperliquid listing. Glamsterdam is a binary with unconfirmed timing.
+
+**Why the ceiling is 25%, not the plan's 0.5×.** The 11-21 memo capped exposure at 25%, set further cuts at 1,589 and 1,506, and made 1,837 the level where re-adding could begin. Price is still about 9% below 1,837. Our repeated lesson (11-05, 11-11, 11-19, 11-20) is that our own triggers are binding. Raising the ceiling to 50% would mean buying back into a confirmed downtrend that hasn't recovered any level that matters. One more check: the 11-21 reflection shows a raw -3.5% five-day return from 1,623, which suggests a close near about 1,566. That would have fired the 1,589 trigger. The Conservative analyst says no lower close happened after 11/20, so the data conflict. Check your own records. If a close below 1,589 did happen, you should already be at 10–15%, and you should stay there.
+
+**Why not Sell, and why the Aggressive analyst's version is rejected.**
+- The Conservative analyst's math holds up. From 1,700, a 1,780 stop risks about 80 points to make about 81 points to 1,619. That is roughly 1:1, not the lopsided trade the Aggressive analyst described. The larger payoff needs 1,580 and then 1,515 to break.
+- RSI hit 19.5 on 21.5B of volume. Volume has since fallen to 8.9B and ATR has dropped from 112 to 94. The 11-19 lesson told us to give oversold momentum more weight, and that call's +0.5% alpha showed that a bounce can hurt a bearish call over a short window.
+- The Aggressive analyst's rule to wait until the 50/200 SMA gap closes before re-adding is rejected. As the Conservative and Neutral analysts both showed, that gap sits about 25% above price, so the rule would keep us out of any recovery. Price triggers do that job.
+
+**Fixes to the trader's order.**
+- The 1,780 "stop" sits above a 1,700 sell, which only makes sense for a short. Following the Neutral analyst, it becomes a daily-close level where we stop selling and reassess.
+- Protection for the remaining long comes from cuts below the current price.
+- Earlier memos found that sell orders resting above spot often never fill. So half the trim happens now, near spot, and the rest has a 3-session market fallback.
+- The Aggressive analyst's earlier cut at 1,619 is adopted in the Neutral analyst's split form: a partial cut at 1,619 on volume, and a deeper cut at 1,580.
+- The Neutral analyst's point about callers with no position is adopted. "Trim" doesn't apply to them, and opening a short is outside this mandate.
+
+**Expected path (checkable).** Over the next 5–10 sessions I expect choppy trading between 1,620 and 1,720. Any bounce toward 1,700–1,780 should fail, followed by a test of 1,580 and then the 1,506–1,515 zone over 2–6 weeks. Grade the call on which daily close comes first: below 1,580 (supports the call) or above 1,780 on expanding volume (counts against it). Do not grade it on 5-day alpha.
+
+**What would change the call.**
+- **Toward Hold, in steps:**
+  - A daily close above 1,780 on expanding volume with a positive histogram: rebuild to about 35%.
+  - A close above 1,837 plus a higher low in both price and RSI held above 1,619: rebuild to about 50%.
+  - A reclaim of the 200 SMA (about 2,100) with ETF inflows and USDT supply on Ethereum growing again: back to standard weight.
+- **Toward Sell:** a close below 1,506, a confirmed death cross with continued outflows, or rising downside odds on Polymarket.
+
+**Data gaps.**
+- No FRED macro data.
+- No Reddit sentiment, and the StockTwits sample is only 30 posts.
+- The 11/29 price bar is missing.
+- The ETF-flow scope is unclear.
+- No funding or on-chain data.
+- The 11-21 and 11-30 price records conflict.
+
+Check 1,672.44 against a live quote before acting. These gaps are part of why this is a deep trim rather than an exit or a short.
+
+**Price Target**: 1550.0
+
+**Time Horizon**: 2-6 weeks (check each daily close against 1,619/1,580/1,506 and 1,780; formal review at ~10 sessions)
+
+<!-- ENTRY_END -->
+
