@@ -199,3 +199,7 @@ date,symbol,rating,source
 2026-11-30,NVDA,Overweight,ai:claude-opus-5-5/claude-haiku-5-5
 2026-11-30,BTC-USD,Underweight,ai:claude-opus-5-5/claude-haiku-5-5
 2026-11-30,ETH-USD,Underweight,ai:claude-opus-5-5/claude-haiku-5-5
+2026-12-01,AAPL,Hold,ai:claude-opus-5-5/claude-haiku-5-5
+2026-12-01,NVDA,Overweight,ai:claude-opus-5-5/claude-haiku-5-5
+2026-12-01,BTC-USD,Underweight,ai:claude-opus-5-5/claude-haiku-5-5
+2026-12-01,ETH-USD,Underweight,ai:claude-opus-5-5/claude-haiku-5-5
