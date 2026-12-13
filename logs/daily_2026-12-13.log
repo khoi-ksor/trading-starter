@@ -1,0 +1,105 @@
+
+##### Daily run 2026-12-13 09:06 #####
+
+=== 09:06:50  step1_get_data.py ===
+Loading OpenBB (the first run takes a minute while it sets itself up)...
+Extensions to add: crypto@2.0.0, equity@2.0.0, openbb_charting@4.0.0, technical@2.0.1, yfinance@2.0.0
+
+Building...
+AAPL: 238 days, 2026-01-02 to 2026-12-11
+NVDA: 238 days, 2026-01-02 to 2026-12-11
+BTC-USD: 347 days, 2026-01-01 to 2026-12-13
+ETH-USD: 347 days, 2026-01-01 to 2026-12-13
+
+=== 09:06:57  step2_ai_signals.py --today --symbols BTC-USD ETH-USD ===
+/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/tradingagents/llm_clients/anthropic_client.py:61: RuntimeWarning: Model 'claude-haiku-5-5' is not in the known model list for provider 'anthropic'. Continuing anyway.
+  self.warn_if_unknown_model()
+/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/langchain_anthropic/chat_models.py:3345: UserWarning: You are attempting to use structured output via forced tool calling, which is not supported when `thinking` is enabled or on claude-opus-5-5. This method will raise an OutputParserException if tool calls are not generated. Consider `method='json_schema'`, disabling `thinking` where supported, or adjusting your prompt to ensure the tool is called.
+  llm = self._get_llm_for_structured_output_when_thinking_is_enabled(
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Reflection failed for AAPL on 2026-11-20: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeNfZyJnwS1QbDbAir, path: /v1/messages, type: invalid_request_error)
+Sentiment Analyst: structured-output invocation failed (400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeNtTxAfBToaFAFzj5, path: /v1/messages, type: invalid_request_error)); retrying once as free text
+Reflection failed for AAPL on 2026-11-23: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeQCbBbFs5HfkBNnGL, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-24: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeRmMDQqpVp9EVpEju, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-25: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeTLrM9PV59NyvVmbH, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-26: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeUq9ekfc8zfE56hSg, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeWVcUj1LAEmbHLH7A, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-30: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeY4cqbozvbLSjQP12, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-12-01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeZg72NAoceJjzRkhY, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-20: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTebNoZaaw1cGrnXfxw, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-23: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTecdDBBzHzMT91Ae9y, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-24: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTedqtHU9mRXR9im6Um, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-25: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTef922So1YApRWGPrm, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-26: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTegRfHrKeDQzpmTvDL, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTehZct1AqguEEV1Hbq, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-30: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeinna9tfMoLHkdaFM, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-12-01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTejwjkTLSDCP3AgdmF, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-25: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTemJqshJkFbkZAgFtV, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-26: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTenPaqGMfi18HRbwRJ, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeoTaLtMV4UrXzZtVb, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-28: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTepsAGTn11Tr575nPM, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-29: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTerRg2jxvKJXg1kRkB, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-30: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTesa8dXKKSXuoubm9R, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-12-01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTetiqDJTq2ox41xPZo, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-25: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTev8R4xfxqqBEzr6r4, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-26: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTewF9CHrRgpyf1cZhR, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTexUZPnZCWUjgG54AB, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-28: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeyWp5BYruru61oM6N, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-29: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTezsBAjcBjPAUuDffQ, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-30: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf228M2tZMxU5BvodH, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-12-01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf3Ca7rxh3WqrUE3NK, path: /v1/messages, type: invalid_request_error)
+/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/tradingagents/llm_clients/anthropic_client.py:61: RuntimeWarning: Model 'claude-haiku-5-5' is not in the known model list for provider 'anthropic'. Continuing anyway.
+  self.warn_if_unknown_model()
+/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/langchain_anthropic/chat_models.py:3345: UserWarning: You are attempting to use structured output via forced tool calling, which is not supported when `thinking` is enabled or on claude-opus-5-5. This method will raise an OutputParserException if tool calls are not generated. Consider `method='json_schema'`, disabling `thinking` where supported, or adjusting your prompt to ensure the tool is called.
+  llm = self._get_llm_for_structured_output_when_thinking_is_enabled(
+Reddit RSS 429 for r/ethereum+CryptoCurrency+CryptoMarkets · ETH — backing off 63.8s then retrying once
+Reflection failed for AAPL on 2026-11-20: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf5Mo5eDAH1DJQi2YY, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-23: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf6EsrcBh4LfpMtiT4, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-24: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf7FtyuLMK5NC4Y9Yz, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-25: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf8Bi1rjhxo9E4WMLY, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-26: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf96GydDWHorvdRyKP, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf9xciEsTYf5888QRU, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-11-30: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfBaMTHWWkApmSFuCW, path: /v1/messages, type: invalid_request_error)
+Reflection failed for AAPL on 2026-12-01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfD9redthb3VtSidbA, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-20: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfE6fCoqzhTyDKdegd, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-23: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfEyzLXP3EEgJmBFXT, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-24: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfFu41jiUJoTFcLsYh, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-25: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfGtqKSLMcRL9cWtJn, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-26: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfHt7m1f5YMBNtsZZh, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfJnSRNnvXY14f6QS3, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-11-30: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfKveaVjfobM13Uezd, path: /v1/messages, type: invalid_request_error)
+Reflection failed for NVDA on 2026-12-01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfM5rHK1CLifwJVWys, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-25: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfN4dqBGQXDYJHhZyP, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-26: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfNtVW7swsd5ttqDqF, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfPna5DqHkXaQPTckJ, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-28: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfQh8kHaYoKqQfyqGo, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-29: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfRyXuL282zqTjz5VJ, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-11-30: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfT5FvJiDLnfrEu7AN, path: /v1/messages, type: invalid_request_error)
+Reflection failed for BTC-USD on 2026-12-01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfUAVePckPWEe42iBo, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-25: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfV7o2DtCNaF2N9yJZ, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-26: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfW4LsfGAYPmH9qVZx, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfWuhHxfk8n6761Jgr, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-28: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfXpWmbECjEwo2nKtq, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-29: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfYzD37piSEKTPUMK2, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-11-30: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfa8v7UVb68cFoR2Zr, path: /v1/messages, type: invalid_request_error)
+Reflection failed for ETH-USD on 2026-12-01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTfbDQXfYycRkJ7JdsW, path: /v1/messages, type: invalid_request_error)
+Reddit RSS fetch failed for r/ethereum+CryptoCurrency+CryptoMarkets · ETH: HTTP Error 404: Not Found
+Sentiment Analyst: structured-output invocation failed (400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTjntjdRSEc5dEt4Aqv, path: /v1/messages, type: invalid_request_error)); retrying once as free text
+2 analyses to run (204 already done). Models: deep=claude-opus-5-5, quick=claude-haiku-5-5
+  2026-12-13  BTC-USD
+  2026-12-13  ETH-USD
+[1/2] BTC-USD on 2026-12-13: the agents are working (a few minutes)...
+  failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTeMEFRDZBt3DSTB7hj, path: /v1/messages, type: invalid_request_error)
+[2/2] ETH-USD on 2026-12-13: the agents are working (a few minutes)...
+  failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyTf5CcrFrvCB3hpK3By, path: /v1/messages, type: invalid_request_error)
+
+=== 09:08:15  step5_paper_trade.py --submit ===
+Alpaca PAPER account: equity $904.89, cash $683.69
+BTC-USD  Underweight from 2026-12-01: skipped, signal is 12 days old
+AAPL     Hold        from 2026-12-01: skipped, signal is 12 days old
+ETH-USD  Underweight from 2026-12-01: skipped, signal is 12 days old
+NVDA     Overweight  from 2026-12-01: skipped, signal is 12 days old
+
+No orders needed.
+
+Daily run finished at 09:08:16.
